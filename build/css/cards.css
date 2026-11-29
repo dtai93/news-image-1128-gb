@@ -1,7 +1,7 @@
 .leads { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 5px; min-height: 0; }
 .lead {
   background: #fffdf8; border: 1px solid #d9cbb3; height: 100%;
-  display: grid; grid-template-rows: 1fr 15px 34px 15px 20px 14px;
+  display: grid; grid-template-rows: 1fr 15px 34px 26px 20px 14px;
   min-width: 0; overflow: hidden;
 }
 .lead-art { background: #102033; overflow: hidden; min-height: 0; }
@@ -20,7 +20,7 @@
   font-weight: 700; color: #14120f;
 }
 .lead h3 { font-size: 15px; line-height: 16.5px; padding: 1px 4px 0; height: 34px; }
-.dek { font-size: 11px; line-height: 13px; padding: 0 4px; color: #1c1915; white-space: nowrap; }
+.dek { font-size: 11px; line-height: 12px; padding: 0 4px; color: #1c1915; }
 .why {
   margin: 0 4px; background: #efe6d4; border-left: 3px solid #9b2335;
   font-size: 10.5px; line-height: 18px; padding: 0 4px; height: 18px;
@@ -28,20 +28,22 @@
 }
 .why b { font-size: 10.5px; letter-spacing: 0.02em; color: #9b2335; }
 .src { font-size: 10.5px; line-height: 14px; padding: 0 4px; color: #5c5348; white-space: nowrap; }
-.mains { display: grid; grid-template-columns: 1fr 158px; gap: 5px; min-height: 0; }
+.mains { display: grid; grid-template-columns: 1fr 158px; grid-template-rows: minmax(0, 1fr); gap: 5px; min-height: 0; }
 .main-grid {
-  display: grid; grid-template-columns: repeat(5, 1fr); grid-template-rows: 1fr 1fr;
-  gap: 4px; min-width: 0;
+  display: grid; grid-template-columns: repeat(5, 1fr); grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 4px; min-width: 0; min-height: 0;
 }
 .main {
   background: #fffdf8; border: 1px solid #d9cbb3; min-width: 0; overflow: hidden;
-  height: 100%; display: grid; grid-template-rows: 1fr 14px 30px 14px;
+  height: 100%; min-height: 0; display: grid; grid-template-rows: minmax(0, 1fr) 14px 30px 34px;
 }
 .main-art { background: #e7eef4; overflow: hidden; position: relative; min-height: 0; }
 .main-art svg { display: block; width: 100%; height: 100%; }
-.main h3 { font-size: 14px; line-height: 15px; padding: 0 3px; height: 30px; }
-.main .dek { font-size: 10.5px; line-height: 13px; padding: 0 3px; }
+.main h3 { font-size: 14px; line-height: 15px; padding: 0 3px; height: 30px; overflow: hidden; }
+.main .dek { font-size: 10.5px; line-height: 11px; padding: 0 3px; overflow: hidden; }
 .main .meta { height: 14px; padding: 0 3px; }
+.main .meta .pl { white-space: nowrap; }
+.msrc { display: block; color: #5c5348; white-space: nowrap; }
 .nums {
   background: #1a2744; color: #f6f1e6; padding: 4px 6px 3px;
   display: grid; grid-template-rows: 14px repeat(6, 1fr); min-height: 0;

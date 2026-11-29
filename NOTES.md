@@ -9,4 +9,9 @@ Counts: Europe 6, Asia 8, Middle East 5, Americas 19, Africa 2, Oceania 2. Tiers
 Weak spots: Africa and Oceania stay thin because Mashaba's mayoral vote, the Mackenzie verdict, the Pacific Archer disabling, Zelensky's BBC interview and the Indiana bank closure were 27 Nov. The "also" list leans on US college finals. Myanmar's death toll covers three days and is labelled that way. Saturday stock closes were left out.
 
 Done: MIT license, gitignore, gate-checked main.ts, data/stories.json, tools/check-stories.mjs.
-Next: phase 2 draws the cream newspaper page from this file. Phase 3 polishes type, the map and the README, and keeps entry.png at 1024 square under 1 MiB.
+Phase 2 now draws the cream newspaper page. Phase 3 polishes type, the map and the README, keeping entry.png at 1024 square under 1 MiB.
+
+Phase 2 rendered a cream front page with 3 leads, 10 illustrated main cards and 29 numbered briefs.
+Added main-card field badges and source lines; shortened copy and constrained the card grid to prevent overlap.
+The map pins the 13 lead and main stories; the date-check box lists six earlier-day exclusions.
+Next: phase 3 can polish remaining typography and verify the submitted 1024-square PNG.

@@ -16,9 +16,9 @@ function leadCard(s) {
     '<div class="src">' + s.src + '</div></article>';
 }
 function mainCard(s) {
-  return '<article class="main"><div class="main-art">' + artCard(s.n, s.badge) + '</div>' +
+  return '<article class="main"><div class="main-art">' + artCard(s.n, s.badge, s.field) + '</div>' +
     '<div class="meta"><span class="pl">' + s.place.toUpperCase() + '</span>' + statusTag(s.status) + '</div>' +
-    '<h3>' + s.h + '</h3><div class="dek">' + s.d + '</div></article>';
+    '<h3>' + s.h + '</h3><div class="dek">' + s.d + '<span class="msrc"> ' + s.src + '</span></div></article>';
 }
 function build() {
   var chips = CHIP_ORDER.map(function (r) {

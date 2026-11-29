@@ -6,7 +6,12 @@ function badge(label) {
   return '<rect x="3" y="3" width="' + w + '" height="16" rx="2" fill="#9b2335"/>' +
     '<text x="7" y="15" fill="#ffffff" font-family="Segoe UI, Arial" font-size="11" font-weight="700">' + label + '</text>';
 }
-function artCard(n, label) {
+function fieldBadge(label) {
+  var w = label.length * 6 + 8;
+  return '<rect x="' + (197 - w) + '" y="3" width="' + w + '" height="16" rx="2" fill="#1a2744"/>' +
+    '<text x="193" y="15" text-anchor="end" fill="#ffffff" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700">' + label + '</text>';
+}
+function artCard(n, label, field) {
   var scenes = {
     4: '<rect width="200" height="80" fill="#f4efe4"/>' +
       '<rect x="40" y="22" width="90" height="48" fill="#f7f3ea" stroke="#1a2744" stroke-width="2"/>' +
@@ -73,5 +78,5 @@ function artCard(n, label) {
       '<path d="M118 22 L138 36" stroke="#1a2744" stroke-width="2"/>' +
       '<path d="M150 50 Q170 30 186 62" fill="none" stroke="#9b2335" stroke-width="2"/>'
   };
-  return cardSvg((scenes[n] || '') + badge(label));
+  return cardSvg((scenes[n] || '') + badge(label) + fieldBadge(field));
 }
