@@ -10,7 +10,7 @@ const DATA = {
     ["1,246", "drones Moscow says it downed"],
     ["10", "Taiwan races won by the DPP"],
     ["12 yrs", "of Labor ended in Victoria"],
-    ["110", "wounded in the Asadabad blast"],
+    ["110", "hurt in Asadabad blast"],
     ["45-0", "Ohio State blanked Michigan"],
     ["170", "migrants missing off Senegal"]
   ],
