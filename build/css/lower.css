@@ -1,0 +1,24 @@
+.lower { display: grid; grid-template-columns: 318px 1fr; gap: 6px; min-height: 0; }
+.mapbox {
+  background: #d4e3f0; border: 1px solid #b7c6d4; position: relative; min-width: 0;
+  display: grid; grid-template-rows: 16px 1fr 14px;
+}
+.mapbox h2 {
+  font-size: 10.5px; letter-spacing: 0.05em; color: #1a2744;
+  padding: 1px 4px 0; font-weight: 700;
+}
+.mapbox svg { width: 100%; height: 100%; display: block; }
+.mapleg {
+  font-size: 10.5px; line-height: 13px; color: #1a2744; padding: 0 4px;
+  white-space: nowrap;
+}
+.also { min-width: 0; display: grid; grid-template-rows: 16px 1fr; }
+.also h2 {
+  font-size: 11px; letter-spacing: 0.04em; color: #1a2744; font-weight: 700;
+}
+.alist {
+  display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(15, 16.6px);
+  grid-auto-flow: column; column-gap: 8px; align-content: start;
+}
+.alist div { font-size: 10.5px; line-height: 16px; white-space: nowrap; color: #1c1915; overflow: hidden; }
+.alist b { font-size: 10.5px; color: #9b2335; }
